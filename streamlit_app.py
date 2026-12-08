@@ -574,12 +574,21 @@ with identify_tab:
         "A game where players secretly identify a traitor",
         "A board game where players roll dice and move tokens",
     ]
+    def load_example(example_text):
+        # Button callbacks run before the next script execution, so the
+        # text-area value can safely be updated before its widget is created.
+        st.session_state.game_description = example_text
+
     example_cols = st.columns(2)
     for index, example in enumerate(examples):
         with example_cols[index % 2]:
-            if st.button(f"💬 {example}", key=f"example_{index}", use_container_width=True):
-                st.session_state.game_description = example
-                st.rerun()
+            st.button(
+                f"💬 {example}",
+                key=f"example_{index}",
+                use_container_width=True,
+                on_click=load_example,
+                args=(example,),
+            )
 
     if st.button("🔍  Identify My Game", type="primary", key="identify_btn"):
         if not description.strip():

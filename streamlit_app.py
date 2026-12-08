@@ -482,7 +482,7 @@ GAMES = [
      "description":"Players develop dragon sanctuaries by excavating caves and attracting dragons. They manage resources and activate dragon abilities to build powerful combinations and score points."}
 ]
 
-assert len(GAMES) == 55, f"Expected 55 games, found {len(GAMES)}"
+assert len(GAMES) == 155, f"Expected 155 games, found {len(GAMES)}"
 
 
 @st.cache_resource(show_spinner="Loading the embedding model and building the 55-game search database...")

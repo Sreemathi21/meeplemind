@@ -261,53 +261,392 @@ Finish by naming the best starting choice and why.
 
 
 
-# ---------------- Streamlit interface ----------------
-st.markdown("<div style='text-align:center;padding:0.5rem 0 1rem 0'><h1>🎲 MeepleMind</h1><p>Discover board games. Identify forgotten favourites. Find your next game night hit.</p></div>", unsafe_allow_html=True)
-st.divider()
-identify_tab, recommend_tab, catalogue_tab = st.tabs(["🔎 Identify a Game", "✨ Discover Games", "📚 Game Catalogue"])
+# ============================================================
+# 5. STREAMLIT USER INTERFACE - MEEPLEMIND DESIGN
+# ============================================================
+
+# Custom styling inspired by the original Gradio interface.
+st.markdown("""
+<style>
+    .stApp {
+        background: #F7F3EA;
+        color: #203A30;
+    }
+    .main .block-container {
+        max-width: 1250px;
+        padding-top: 2rem;
+        padding-bottom: 2rem;
+    }
+    h1, h2, h3, p, label, .stMarkdown, [data-testid="stCaptionContainer"] {
+        color: #203A30;
+    }
+    #hero {
+        background: linear-gradient(120deg, #142D25, #285744);
+        border-radius: 24px;
+        padding: 34px 38px;
+        color: #FFF9EE;
+        margin-bottom: 25px;
+        box-shadow: 0 10px 28px rgba(20, 45, 37, 0.12);
+    }
+    #hero h1, #hero h2, #hero p, #hero small, #hero span {
+        color: #FFF9EE !important;
+    }
+    #hero h1 {
+        font-size: clamp(2rem, 4vw, 2.8rem);
+        font-weight: 850;
+        line-height: 1.2;
+        margin: 0 0 12px 0;
+    }
+    #hero h2 {
+        font-size: 1.45rem;
+        margin: 0;
+        letter-spacing: 1px;
+    }
+    #hero p {
+        color: #E4EDE4 !important;
+        font-size: 1.08rem;
+        line-height: 1.7;
+        margin-bottom: 0;
+        max-width: 760px;
+    }
+    #hero small {
+        color: #F1C18B !important;
+        letter-spacing: 3px;
+        font-size: 0.75rem;
+    }
+    .brand-row {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        margin-bottom: 24px;
+    }
+    .logo {
+        width: 66px;
+        height: 66px;
+        border-radius: 19px;
+        background: #F0A45A;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 40px;
+        flex-shrink: 0;
+    }
+    .hero-content {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 24px;
+    }
+    .dice-scene {
+        width: 125px;
+        height: 125px;
+        perspective: 600px;
+        flex-shrink: 0;
+        margin-right: 18px;
+    }
+    .dice {
+        width: 66px;
+        height: 66px;
+        position: relative;
+        transform-style: preserve-3d;
+        animation: roll 7s infinite linear;
+        margin: 25px;
+    }
+    .face {
+        position: absolute;
+        width: 66px;
+        height: 66px;
+        background: #FFF8E9;
+        border: 3px solid #EBA04E;
+        border-radius: 12px;
+        color: #234C3D !important;
+        font-size: 32px;
+        font-weight: bold;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        backface-visibility: visible;
+    }
+    .front  { transform: translateZ(33px); }
+    .back   { transform: rotateY(180deg) translateZ(33px); }
+    .right  { transform: rotateY(90deg) translateZ(33px); }
+    .left   { transform: rotateY(-90deg) translateZ(33px); }
+    .top    { transform: rotateX(90deg) translateZ(33px); }
+    .bottom { transform: rotateX(-90deg) translateZ(33px); }
+    @keyframes roll {
+        0% { transform: rotateX(0deg) rotateY(0deg); }
+        100% { transform: rotateX(360deg) rotateY(720deg); }
+    }
+    .choice-heading {
+        text-align: center;
+        padding: 14px 8px 25px;
+    }
+    .choice-heading h1 {
+        color: #173F30 !important;
+        font-size: clamp(1.65rem, 3vw, 2.25rem);
+        font-weight: 850;
+        margin-bottom: 8px;
+    }
+    .choice-heading p {
+        color: #52665B !important;
+        font-size: 1.05rem;
+    }
+    .section-intro {
+        padding: 8px 2px 16px;
+    }
+    .section-intro h2 {
+        color: #194531 !important;
+        font-size: 1.8rem;
+        font-weight: 850;
+        margin-bottom: 8px;
+    }
+    .section-intro p {
+        color: #52665B !important;
+        font-size: 1.03rem;
+        line-height: 1.75;
+    }
+    .section-heading {
+        color: #214A37 !important;
+        font-size: 1.35rem;
+        font-weight: 800;
+        margin: 18px 0 10px;
+    }
+    /* Large two-tab navigation */
+    div[data-testid="stTabs"] button[role="tab"] {
+        background: #E8EDE5;
+        border: 1px solid #D8E1D5;
+        border-radius: 13px 13px 0 0;
+        padding: 16px 22px;
+        min-height: 58px;
+        color: #294B3B;
+        font-size: 1.02rem;
+        font-weight: 800;
+    }
+    div[data-testid="stTabs"] button[role="tab"][aria-selected="true"] {
+        background: #285744;
+        color: #FFFFFF;
+        border-color: #285744;
+    }
+    div[data-testid="stTabs"] button[role="tab"] p {
+        color: inherit !important;
+        font-weight: 800;
+    }
+    div[data-testid="stTabs"] [data-baseweb="tab-highlight"] {
+        background: #E9A45E;
+    }
+    /* Inputs */
+    .stTextArea textarea, .stTextInput input, .stSelectbox div[data-baseweb="select"] > div {
+        background: #FFFFFF !important;
+        color: #203A30 !important;
+        border: 1px solid #C9D5C9 !important;
+        border-radius: 10px !important;
+    }
+    .stTextArea textarea::placeholder, .stTextInput input::placeholder {
+        color: #718176 !important;
+        opacity: 1;
+    }
+    .stSlider [data-baseweb="slider"] div[role="slider"] {
+        background: #285744;
+    }
+    .stCheckbox label, .stMultiSelect label, .stSelectbox label,
+    .stSlider label, .stTextArea label {
+        color: #203A30 !important;
+        font-weight: 750 !important;
+    }
+    /* Primary action buttons */
+    .stButton > button[kind="primary"] {
+        background: #285744 !important;
+        color: #FFFFFF !important;
+        border: none !important;
+        border-radius: 14px !important;
+        min-height: 58px;
+        padding: 10px 22px;
+        font-size: 1.05rem;
+        font-weight: 850;
+        width: 100%;
+        transition: 0.2s ease;
+    }
+    .stButton > button[kind="primary"] p {
+        color: #FFFFFF !important;
+        font-weight: 850;
+    }
+    .stButton > button[kind="primary"]:hover {
+        background: #E9A45E !important;
+        color: #183A2D !important;
+        transform: translateY(-2px);
+        border: none !important;
+    }
+    .stButton > button[kind="primary"]:hover p {
+        color: #183A2D !important;
+    }
+    .result-panel {
+        background: #FFFFFF;
+        border: 1px solid #DCE4D9;
+        border-radius: 17px;
+        padding: 20px 23px;
+        margin-top: 18px;
+    }
+    .result-panel h2, .result-panel h3 {
+        color: #1C543B !important;
+    }
+    .footer {
+        text-align: center;
+        padding: 25px 10px 8px;
+        margin-top: 30px;
+        border-top: 2px solid #DCE4D9;
+        color: #52665B;
+    }
+    .footer h3 {
+        color: #285744 !important;
+        font-size: 1.45rem;
+        margin-bottom: 4px;
+    }
+    @media (max-width: 700px) {
+        #hero { padding: 24px; }
+        .dice-scene { display: none; }
+        div[data-testid="stTabs"] button[role="tab"] {
+            padding: 12px 8px;
+            font-size: 0.86rem;
+        }
+    }
+</style>
+""", unsafe_allow_html=True)
+
+# ---------------- HERO ----------------
+st.markdown("""
+<div id="hero">
+    <div class="brand-row">
+        <div class="logo">🎲</div>
+        <div>
+            <h2>MEEPLEMIND</h2>
+            <small>DISCOVER • IDENTIFY • PLAY</small>
+        </div>
+    </div>
+    <div class="hero-content">
+        <div>
+            <h1>Every game has a story.</h1>
+            <p>Remember a game but forgot its name? Or searching for your next favourite? Let AI help you discover it.</p>
+        </div>
+        <div class="dice-scene">
+            <div class="dice">
+                <div class="face front">⚄</div>
+                <div class="face back">⚅</div>
+                <div class="face right">⚂</div>
+                <div class="face left">⚃</div>
+                <div class="face top">⚀</div>
+                <div class="face bottom">⚁</div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="choice-heading">
+    <h1>🎯 What would you like to do today?</h1>
+    <p>Choose one of the two experiences below. Your next gaming adventure starts here!</p>
+</div>
+""", unsafe_allow_html=True)
+
+# ---------------- TWO MAIN EXPERIENCES ----------------
+identify_tab, recommend_tab = st.tabs(["🔎  Identify a Game", "✨  Discover Games"])
 
 with identify_tab:
-    st.subheader("What game are you trying to remember?")
-    st.write("Describe anything you remember: mechanics, cards, board, roles, objective, or a memorable moment.")
-    description = st.text_area("Your memory of the game", height=150, placeholder="Example: Everyone had hidden roles. At night some players secretly opened their eyes, and during the day we discussed and voted...")
-    if st.button("Identify My Game", type="primary", key="identify_btn"):
+    st.markdown("""
+    <div class="section-intro">
+        <h2>🧩 I Remember the Game, But Not Its Name!</h2>
+        <p>Describe anything you remember: rules, cards, actions, board layout, characters or mechanics. Even an incomplete description is fine.</p>
+    </div>
+    """, unsafe_allow_html=True)
+
+    description = st.text_area(
+        "💭 Describe the game you remember",
+        height=145,
+        placeholder=(
+            "Example: I remember a card game where players can reverse direction, "
+            "skip turns and make other players draw extra cards..."
+        ),
+        key="game_description"
+    )
+
+    st.markdown('<div class="section-heading">💡 Need some inspiration?</div>', unsafe_allow_html=True)
+    examples = [
+        "A card game where players reverse direction and skip turns",
+        "A game where players work together to stop diseases",
+        "A game where players stack wooden blocks without making the tower fall",
+        "A game where players secretly identify a traitor",
+        "A board game where players roll dice and move tokens",
+    ]
+    example_cols = st.columns(2)
+    for index, example in enumerate(examples):
+        with example_cols[index % 2]:
+            if st.button(f"💬 {example}", key=f"example_{index}", use_container_width=True):
+                st.session_state.game_description = example
+                st.rerun()
+
+    if st.button("🔍  Identify My Game", type="primary", key="identify_btn"):
         if not description.strip():
             st.warning("Please describe the game first.")
         else:
-            with st.spinner("Searching the 55-game catalogue and asking MeepleMind..."):
+            with st.spinner("Searching the game database and asking MeepleMind..."):
                 try:
-                    st.markdown(identify_game(description))
+                    answer = identify_game(description)
+                    st.markdown('<div class="result-panel">', unsafe_allow_html=True)
+                    st.markdown(answer)
+                    st.markdown('</div>', unsafe_allow_html=True)
                 except Exception as exc:
                     st.error(f"Identification failed: {type(exc).__name__}: {exc}")
 
 with recommend_tab:
-    st.subheader("Find a game for your next game night")
-    st.write("Choose your group size, preferred category, play style and maximum duration.")
-    c1, c2 = st.columns(2)
-    with c1:
-        players = st.slider("Number of players", min_value=1, max_value=20, value=4)
-        categories = ["Any"] + sorted({g["category"] for g in GAMES})
-        game_type = st.selectbox("Game category", categories)
-    with c2:
-        max_time = st.slider("Maximum playing time (minutes)", min_value=5, max_value=180, value=60, step=5)
-        all_vibes = sorted({v.strip() for g in GAMES for v in g["vibes"].split(",")})
-        game_vibes = st.multiselect("Preferred styles (optional)", all_vibes)
-    if st.button("Recommend Games", type="primary", key="recommend_btn"):
-        with st.spinner("Finding suitable games and preparing recommendations..."):
+    st.markdown("""
+    <div class="section-intro">
+        <h2>🎲 Find Your Next Favourite Game!</h2>
+        <p>Not sure what to play? Tell us about your group and the kind of experience you want. MeepleMind will suggest games that match your preferences.</p>
+    </div>
+    """, unsafe_allow_html=True)
+
+    left_col, right_col = st.columns(2, gap="large")
+    with left_col:
+        st.markdown('<div class="section-heading">👥 Your Group</div>', unsafe_allow_html=True)
+        players = st.slider("Number of Players", min_value=1, max_value=20, value=4, step=1)
+        st.markdown('<div class="section-heading">🎯 Game Category</div>', unsafe_allow_html=True)
+        category_choices = [
+            "Any", "Strategy", "Card Game", "Party Game", "Family Game",
+            "Cooperative", "Abstract", "Word Game", "Social Deduction",
+            "Traditional Indian Game"
+        ]
+        game_type = st.selectbox("Preferred Game Category", category_choices, index=0)
+
+    with right_col:
+        st.markdown('<div class="section-heading">✨ Your Gaming Experience</div>', unsafe_allow_html=True)
+        vibe_choices = [
+            "Strategic", "Fun & Party", "Cooperative", "Competitive",
+            "Social Deduction", "Family Friendly", "Quick & Casual"
+        ]
+        game_vibes = st.multiselect(
+            "What kind of experience do you want?",
+            options=vibe_choices,
+            help="Choose one or more styles. Leave empty if you have no preference."
+        )
+        st.markdown('<div class="section-heading">⏱️ Playing Time</div>', unsafe_allow_html=True)
+        max_time = st.slider(
+            "Maximum Playing Time (minutes)",
+            min_value=10, max_value=180, value=60, step=5
+        )
+
+    st.markdown("---")
+    if st.button("🎲  Discover My Games", type="primary", key="recommend_btn"):
+        with st.spinner("Finding suitable games and preparing your recommendations..."):
             try:
-                st.markdown(recommend_by_preferences(players, game_type, game_vibes, max_time))
+                answer = recommend_by_preferences(players, game_type, game_vibes, max_time)
+                st.markdown('<div class="result-panel">', unsafe_allow_html=True)
+                st.markdown(answer)
+                st.markdown('</div>', unsafe_allow_html=True)
             except Exception as exc:
                 st.error(f"Recommendation failed: {type(exc).__name__}: {exc}")
 
-with catalogue_tab:
-    st.subheader("Explore all 55 games")
-    search = st.text_input("Search by game name, category, or description")
-    filtered = [g for g in GAMES if search.lower() in (g["name"] + " " + g["category"] + " " + g["description"] + " " + g["vibes"]).lower()]
-    st.caption(f"Showing {len(filtered)} of {len(GAMES)} games")
-    for game in filtered:
-        with st.expander(f"🎲 {game['name']} · {game['min']}–{game['max']} players · ~{game['time']} min"):
-            st.write(game["description"])
-            st.caption(f"Category: {game['category']}  |  Complexity: {game['complexity']}  |  Styles: {game['vibes']}")
-
-st.divider()
-st.caption("MeepleMind · Powered by Sentence Transformers, ChromaDB and Google Gemini")
+# ---------------- FOOTER ----------------
+st.markdown("""
+<div class="footer">
+    <h3>🎲 MeepleMind</h3>
+    <p>Find the game. Discover the fun.</p>
+    <small>Powered by RAG • ChromaDB • Sentence Transformers • Gemini</small>
+</div>
+""", unsafe_allow_html=True)

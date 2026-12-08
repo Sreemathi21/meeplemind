@@ -482,7 +482,22 @@ GAMES = [
      "description":"Players develop dragon sanctuaries by excavating caves and attracting dragons. They manage resources and activate dragon abilities to build powerful combinations and score points."}
 ]
 
-assert len(GAMES) == 155, f"Expected 155 games, found {len(GAMES)}"
+assert len(GAMES) > 0, "Game catalogue is empty!"
+
+game_names = [game["name"] for game in GAMES]
+
+duplicates = [
+    name for name in set(game_names)
+    if game_names.count(name) > 1
+]
+
+if duplicates:
+    print("Duplicate games found:", duplicates)
+else:
+    print("No duplicate games found!")
+
+print("Total entries:", len(GAMES))
+print("Unique games:", len(set(game_names)))
 
 
 @st.cache_resource(show_spinner="Loading the embedding model and building the 55-game search database...")

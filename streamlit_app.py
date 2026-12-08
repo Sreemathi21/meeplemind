@@ -99,6 +99,345 @@ GAMES = [
     {"name":"Pallanguzhi", "min":2,"max":2,"time":20,"category":"Traditional Indian Game","complexity":"Medium","vibes":"Strategic, Traditional, Competitive", "description":"A traditional South Indian mancala-style game played with a wooden board of pits and shells or seeds. Players sow counters around pits and capture according to the local variant's counting rules."},
     {"name":"Chowka Bara", "min":2,"max":4,"time":30,"category":"Traditional Indian Game","complexity":"Easy","vibes":"Family Friendly, Strategic, Competitive", "description":"A traditional Indian race game played on a cross-shaped board, often using cowrie shells or dice-like pieces to determine movement. Players race tokens around the track and try to reach home."},
     {"name":"Aadu Puli Aattam", "min":2,"max":2,"time":30,"category":"Traditional Indian Game","complexity":"Medium","vibes":"Strategic, Abstract, Competitive", "description":"A traditional Tamil strategy game known as Goats and Tigers. One player controls tigers that capture goats; the other places and moves goats to surround and immobilize the tigers."},
+        # ============================================================
+    # 100 ADDITIONAL BOARD GAMES
+    # ============================================================
+
+    {"name":"7 Wonders Duel", "min":2,"max":2,"time":30,"category":"Strategy","complexity":"Medium","vibes":"Strategic, Competitive",
+     "description":"A two-player civilization-building card game. Players draft cards across three ages to develop science, military strength and infrastructure. Victory can come through military dominance, scientific progress or points."},
+
+    {"name":"Agricola", "min":1,"max":4,"time":90,"category":"Strategy","complexity":"Hard","vibes":"Strategic, Competitive",
+     "description":"Players manage a farming family, collecting resources, building rooms, ploughing fields and raising animals. They must feed their family while expanding their farm and scoring points."},
+
+    {"name":"Alhambra", "min":2,"max":6,"time":60,"category":"Strategy","complexity":"Medium","vibes":"Strategic, Family Friendly, Competitive",
+     "description":"Players collect money cards and purchase different building tiles to construct their own Alhambra. Careful tile placement and managing several currencies are important for scoring."},
+
+    {"name":"Anomia", "min":3,"max":6,"time":30,"category":"Party Game","complexity":"Easy","vibes":"Fun & Party, Quick & Casual, Social",
+     "description":"Players reveal cards containing symbols and categories. When matching symbols appear, the players involved race to name something belonging to the opponent's category."},
+
+    {"name":"Ark Nova", "min":1,"max":4,"time":150,"category":"Strategy","complexity":"Hard","vibes":"Strategic, Competitive",
+     "description":"Players design and manage modern zoos by building enclosures, playing animal cards, supporting conservation projects and attracting visitors. They balance conservation and appeal to achieve victory."},
+
+    {"name":"Bananagrams", "min":1,"max":8,"time":15,"category":"Word Game","complexity":"Easy","vibes":"Quick & Casual, Competitive, Family Friendly",
+     "description":"Players race to arrange letter tiles into connected crossword-style word grids. Everyone plays simultaneously, rearranging their words as new tiles are drawn until one player uses all their letters."},
+
+    {"name":"Battleship", "min":2,"max":2,"time":30,"category":"Strategy","complexity":"Easy","vibes":"Strategic, Competitive, Family Friendly",
+     "description":"Two players secretly position ships on ocean grids and take turns calling coordinates to attack. The goal is to locate and sink all the opponent's ships before they sink yours."},
+
+    {"name":"Betrayal at House on the Hill", "min":3,"max":6,"time":60,"category":"Adventure Game","complexity":"Medium","vibes":"Cooperative, Social Deduction, Strategic",
+     "description":"Players explore a haunted mansion together, discovering rooms and collecting items. During the game a haunting begins, turning one player into a traitor in many scenarios with unique objectives."},
+
+    {"name":"Blokus", "min":2,"max":4,"time":30,"category":"Abstract","complexity":"Easy","vibes":"Strategic, Competitive, Family Friendly",
+     "description":"Players place coloured geometric pieces on a shared board. Each new piece must touch another piece of the same colour only at the corners. The aim is to place as many pieces as possible."},
+
+    {"name":"Blood Rage", "min":2,"max":4,"time":90,"category":"Strategy","complexity":"Hard","vibes":"Strategic, Competitive",
+     "description":"Players control Viking clans competing for glory during Ragnarok. They draft cards, recruit warriors, complete quests and battle over territories before the world ends."},
+
+    {"name":"Camel Up", "min":3,"max":8,"time":30,"category":"Family Game","complexity":"Easy","vibes":"Fun & Party, Competitive, Family Friendly",
+     "description":"Players bet on racing camels moving around a track. Camels can stack on top of one another and carry other camels forward. Players predict race outcomes to earn the most money."},
+
+    {"name":"Captain Sonar", "min":2,"max":8,"time":45,"category":"Team Game","complexity":"Medium","vibes":"Cooperative, Strategic, Competitive",
+     "description":"Two teams operate submarines in real time or turn-based mode. Each team has different roles such as captain, engineer and radio operator. They communicate to locate and destroy the opposing submarine."},
+
+    {"name":"Cascadia", "min":1,"max":4,"time":45,"category":"Abstract","complexity":"Easy","vibes":"Strategic, Family Friendly, Quick & Casual",
+     "description":"Players build habitats and arrange wildlife tokens in the Pacific Northwest. They score by creating suitable patterns for animals and connecting large habitat regions."},
+
+    {"name":"Castles of Burgundy", "min":2,"max":4,"time":90,"category":"Strategy","complexity":"Medium","vibes":"Strategic, Competitive",
+     "description":"Players develop estates in medieval Burgundy using dice to acquire buildings, animals, ships and mines. They plan tile placement and complete regions to earn victory points."},
+
+    {"name":"Century: Spice Road", "min":2,"max":5,"time":45,"category":"Strategy","complexity":"Easy","vibes":"Strategic, Competitive, Quick & Casual",
+     "description":"Players trade and upgrade coloured spice cubes using merchant cards. They use combinations of actions to collect valuable spices and fulfil point-scoring orders."},
+
+    {"name":"Clank!", "min":2,"max":4,"time":60,"category":"Adventure Game","complexity":"Medium","vibes":"Strategic, Competitive, Fun & Party",
+     "description":"Players explore a dragon's dungeon, collecting treasures and building a deck of cards. Making noise creates Clank cubes that increase the risk of dragon attacks while escaping with valuable loot."},
+
+    {"name":"Clank! Catacombs", "min":2,"max":4,"time":90,"category":"Adventure Game","complexity":"Medium","vibes":"Strategic, Competitive",
+     "description":"Players explore a changing underground dungeon by placing room tiles. They build their decks, fight monsters, collect treasures and try to escape before the dungeon becomes too dangerous."},
+
+    {"name":"Cockroach Poker", "min":2,"max":6,"time":20,"category":"Card Game","complexity":"Easy","vibes":"Bluffing, Fun & Party, Social",
+     "description":"Players pass cards face down while claiming they contain insects such as cockroaches or rats. The receiver must decide whether to believe the claim or challenge it. The goal is to avoid collecting too many matching cards."},
+
+    {"name":"Concept", "min":2,"max":12,"time":40,"category":"Party Game","complexity":"Easy","vibes":"Fun & Party, Cooperative, Creative",
+     "description":"Players communicate words or phrases using icons on a shared board. They place markers on symbols representing concepts such as colour, size, action and objects while others guess the answer."},
+
+    {"name":"Cosmic Encounter", "min":3,"max":5,"time":90,"category":"Strategy","complexity":"Medium","vibes":"Strategic, Competitive, Social",
+     "description":"Players control alien civilizations, each with a unique special power. They negotiate alliances and battle for colonies on other planets while using cards and abilities to change the outcome."},
+
+    {"name":"Cryptid", "min":3,"max":5,"time":50,"category":"Deduction","complexity":"Medium","vibes":"Strategic, Competitive, Social",
+     "description":"Players investigate a map to discover the hidden location of a mysterious creature. Each player has a clue about its habitat and must use deduction while preventing opponents from solving the puzzle first."},
+
+    {"name":"Deception: Murder in Hong Kong", "min":4,"max":12,"time":20,"category":"Social Deduction","complexity":"Easy","vibes":"Social Deduction, Fun & Party, Competitive",
+     "description":"Players investigate a murder while one player secretly acts as the murderer. The forensic scientist provides clues using evidence tiles, and investigators try to identify the killer and murder weapon."},
+
+    {"name":"Dominion", "min":2,"max":4,"time":30,"category":"Card Game","complexity":"Medium","vibes":"Strategic, Competitive",
+     "description":"Players build their own decks by purchasing treasure, action and victory cards. They improve their deck over several turns and try to collect the most victory points by the end."},
+
+    {"name":"Downforce", "min":2,"max":6,"time":30,"category":"Racing Game","complexity":"Easy","vibes":"Competitive, Fun & Party, Quick & Casual",
+     "description":"Players bid on racing cars, play cards to move vehicles and place bets on which cars will finish in the top positions. Winning requires both smart card play and successful betting."},
+
+    {"name":"Everdell", "min":1,"max":4,"time":60,"category":"Strategy","complexity":"Medium","vibes":"Strategic, Creative, Family Friendly",
+     "description":"Players build a woodland city populated by forest creatures. They place workers to collect resources and play combinations of construction and character cards to create an efficient city."},
+
+    {"name":"Five Tribes", "min":2,"max":4,"time":90,"category":"Strategy","complexity":"Hard","vibes":"Strategic, Competitive",
+     "description":"Players move coloured meeples across a modular board using a mancala-style movement mechanism. They collect resources, control tribes, summon djinns and compete to gain the most points."},
+
+    {"name":"Flamecraft", "min":1,"max":5,"time":60,"category":"Family Game","complexity":"Easy","vibes":"Family Friendly, Strategic, Creative",
+     "description":"Players become Flamekeepers helping friendly dragons work in magical shops. They gather resources, enchant shops and attract dragons to earn reputation and rewards."},
+
+    {"name":"Flamme Rouge", "min":2,"max":4,"time":45,"category":"Racing Game","complexity":"Easy","vibes":"Strategic, Competitive, Quick & Casual",
+     "description":"Players control two bicycle racers, a Rouleur and a Sprinteur, using cards to move them along a race track. They must manage fatigue and position their riders to cross the finish line first."},
+
+    {"name":"Forbidden Desert", "min":2,"max":5,"time":45,"category":"Cooperative","complexity":"Medium","vibes":"Cooperative, Strategic, Family Friendly",
+     "description":"Players work together to survive in a shifting desert, collecting parts of a flying machine before a sandstorm overwhelms them. Each character has a special ability that helps the team."},
+
+    {"name":"Galaxy Trucker", "min":2,"max":4,"time":60,"category":"Strategy","complexity":"Medium","vibes":"Fun & Party, Strategic, Competitive",
+     "description":"Players quickly build spaceships from available tiles and send them on dangerous journeys. Their ships face meteorites, enemies and other hazards while transporting cargo and earning money."},
+
+    {"name":"Ganz Schön Clever", "min":1,"max":4,"time":30,"category":"Dice Game","complexity":"Medium","vibes":"Strategic, Quick & Casual, Competitive",
+     "description":"Players roll coloured dice and choose numbers to fill sections on a scoring sheet. Clever combinations trigger bonuses and extra turns, creating opportunities for high scores."},
+
+    {"name":"Gloomhaven", "min":1,"max":4,"time":120,"category":"Adventure Game","complexity":"Hard","vibes":"Cooperative, Strategic",
+     "description":"A campaign-based tactical fantasy adventure. Players control unique mercenaries, explore scenarios, fight monsters and make decisions that influence an evolving world."},
+
+    {"name":"Hanamikoji", "min":2,"max":2,"time":20,"category":"Card Game","complexity":"Medium","vibes":"Strategic, Competitive, Quick & Casual",
+     "description":"Two players compete to win the favour of seven geisha by collecting matching gift cards. Each player has limited actions for offering, discarding and selecting cards, making every decision important."},
+
+    {"name":"Heat: Pedal to the Metal", "min":1,"max":6,"time":60,"category":"Racing Game","complexity":"Medium","vibes":"Strategic, Competitive, Fun & Party",
+     "description":"Players race cars around tracks using a hand of cards to control speed. They manage heat in their engines, handle corners and improve their cars while trying to finish first."},
+
+    {"name":"Hive", "min":2,"max":2,"time":20,"category":"Abstract","complexity":"Medium","vibes":"Strategic, Competitive, Quick & Casual",
+     "description":"A two-player abstract strategy game played with insect tiles instead of a board. Players move different insects with unique abilities and try to surround the opponent's queen bee."},
+
+    {"name":"Jaipur", "min":2,"max":2,"time":30,"category":"Card Game","complexity":"Easy","vibes":"Strategic, Competitive, Quick & Casual",
+     "description":"Two merchants compete to trade goods such as spices, cloth and precious stones. Players collect and exchange cards, sell goods in sets and earn bonuses for valuable trades."},
+
+    {"name":"Karuba", "min":2,"max":4,"time":40,"category":"Family Game","complexity":"Easy","vibes":"Strategic, Family Friendly",
+     "description":"Players build paths through a jungle to guide explorers towards hidden temples. They place tiles to create routes while collecting valuable treasures along the way."},
+
+    {"name":"King of Tokyo", "min":2,"max":6,"time":30,"category":"Dice Game","complexity":"Easy","vibes":"Fun & Party, Competitive, Quick & Casual",
+     "description":"Players control giant monsters fighting to become the King of Tokyo. They roll dice to attack, heal, gain energy and score points while purchasing special power cards."},
+
+    {"name":"King of New York", "min":2,"max":6,"time":40,"category":"Dice Game","complexity":"Medium","vibes":"Fun & Party, Competitive, Strategic",
+     "description":"Players control monsters battling for control of New York City. Dice determine attacks, energy, destruction and healing, while players compete for victory points and dominance."},
+
+    {"name":"Letter Jam", "min":2,"max":6,"time":45,"category":"Word Game","complexity":"Medium","vibes":"Cooperative, Creative, Social",
+     "description":"Players hold hidden letter cards that only other players can see. They give word clues to help teammates identify their own letters and eventually reconstruct their secret words."},
+
+    {"name":"Lost Cities", "min":2,"max":2,"time":30,"category":"Card Game","complexity":"Easy","vibes":"Strategic, Competitive, Quick & Casual",
+     "description":"Two players lead expeditions by playing numbered cards in ascending order across different colours. They must decide when to invest in expeditions and manage the risk of losing points."},
+
+    {"name":"Machi Koro", "min":2,"max":4,"time":30,"category":"Dice Game","complexity":"Easy","vibes":"Family Friendly, Strategic, Quick & Casual",
+     "description":"Players build a city by purchasing establishments that generate income when dice are rolled. They compete to construct important landmarks before the other players."},
+
+    {"name":"Magic Maze", "min":1,"max":8,"time":15,"category":"Cooperative","complexity":"Medium","vibes":"Cooperative, Fun & Party, Quick & Casual",
+     "description":"Players work together to guide fantasy characters through a shopping mall to steal equipment and escape. Each player can perform only specific movement actions, and communication is restricted."},
+
+    {"name":"Memoir '44", "min":2,"max":2,"time":60,"category":"Strategy","complexity":"Medium","vibes":"Strategic, Competitive",
+     "description":"A two-player historical battle game using miniature units and scenario maps. Players issue command cards to move infantry, armour and artillery while trying to achieve battlefield objectives."},
+
+    {"name":"MicroMacro: Crime City", "min":1,"max":4,"time":30,"category":"Deduction","complexity":"Easy","vibes":"Cooperative, Deduction, Family Friendly",
+     "description":"Players investigate crime cases on a large illustrated city map. They follow characters across different locations and moments to reconstruct events and answer investigation questions."},
+
+    {"name":"Modern Art", "min":3,"max":5,"time":45,"category":"Strategy","complexity":"Medium","vibes":"Strategic, Competitive, Social",
+     "description":"Players act as art dealers buying and selling paintings by different artists. They use auctions to influence market values and earn money from artworks that become popular."},
+
+    {"name":"Munchkin", "min":3,"max":6,"time":60,"category":"Card Game","complexity":"Easy","vibes":"Fun & Party, Competitive, Social",
+     "description":"Players explore dungeons, fight monsters, collect treasure and equip powerful items. They can negotiate or interfere with opponents while racing to reach the required level."},
+
+    {"name":"Onitama", "min":2,"max":2,"time":20,"category":"Abstract","complexity":"Easy","vibes":"Strategic, Competitive, Quick & Casual",
+     "description":"A two-player martial arts strategy game. Players move students and a master using shared movement cards. They win by capturing the opponent's master or reaching the opponent's temple."},
+
+    {"name":"Patchwork", "min":2,"max":2,"time":30,"category":"Abstract","complexity":"Easy","vibes":"Strategic, Competitive, Quick & Casual",
+     "description":"Two players select fabric pieces of different shapes and sew them onto personal quilt boards. They manage buttons as currency and time as a resource while trying to fill their boards efficiently."},
+
+    {"name":"Photosynthesis", "min":2,"max":4,"time":60,"category":"Strategy","complexity":"Medium","vibes":"Strategic, Competitive, Family Friendly",
+     "description":"Players grow trees in a shared forest and collect sunlight as the sun moves around the board. Trees can shade other trees, and mature trees are harvested for points."},
+
+    {"name":"Point Salad", "min":2,"max":6,"time":30,"category":"Card Game","complexity":"Easy","vibes":"Strategic, Family Friendly, Quick & Casual",
+     "description":"Players draft vegetable cards and scoring cards to create combinations that earn points. Different scoring conditions reward different vegetables, encouraging flexible strategies."},
+
+    {"name":"Qwirkle", "min":2,"max":4,"time":45,"category":"Abstract","complexity":"Easy","vibes":"Strategic, Family Friendly, Competitive",
+     "description":"Players place coloured tiles with different shapes into rows and columns. Each line must contain either matching colours or matching shapes without duplicates, and completing six-tile lines earns bonuses."},
+
+    {"name":"Quacks of Quedlinburg", "min":2,"max":4,"time":45,"category":"Bag Building","complexity":"Easy","vibes":"Fun & Party, Strategic, Competitive",
+     "description":"Players draw ingredient tokens from personal bags to brew potions in their cauldrons. They push their luck for better rewards but risk an explosion if too many dangerous ingredients are drawn."},
+
+    {"name":"Ra", "min":2,"max":5,"time":45,"category":"Auction Game","complexity":"Medium","vibes":"Strategic, Competitive",
+     "description":"Players participate in auctions to collect sets of tiles representing civilizations, monuments and disasters in ancient Egypt. They manage limited bidding tokens and try to score the most points."},
+
+    {"name":"Railroad Ink", "min":1,"max":6,"time":30,"category":"Roll and Write","complexity":"Easy","vibes":"Strategic, Quick & Casual, Family Friendly",
+     "description":"Players draw road and railway routes on personal boards using dice results. They try to connect exits, build networks and avoid unfinished routes while completing objectives."},
+
+    {"name":"Red7", "min":2,"max":4,"time":30,"category":"Card Game","complexity":"Medium","vibes":"Strategic, Competitive, Quick & Casual",
+     "description":"Players compete under changing rules determined by coloured cards. The active player must be winning the current rule at the end of their turn or they are eliminated."},
+
+    {"name":"Res Arcana", "min":2,"max":4,"time":60,"category":"Strategy","complexity":"Medium","vibes":"Strategic, Competitive",
+     "description":"Players use magical artifacts, essences and powerful combinations to claim places of power and monuments. Efficient resource management and card combinations are central to winning."},
+
+    {"name":"Rummikub", "min":2,"max":4,"time":45,"category":"Tile Game","complexity":"Easy","vibes":"Strategic, Family Friendly, Competitive",
+     "description":"Players arrange numbered tiles into sets and runs on the table. They can rearrange existing combinations to play more tiles and aim to empty their racks first."},
+
+    {"name":"Santorini", "min":2,"max":4,"time":20,"category":"Abstract","complexity":"Easy","vibes":"Strategic, Competitive, Quick & Casual",
+     "description":"Players move workers around a three-dimensional building grid and construct towers. The objective is to move a worker onto the third level of a building while using special god powers."},
+
+    {"name":"Scythe", "min":1,"max":5,"time":115,"category":"Strategy","complexity":"Hard","vibes":"Strategic, Competitive",
+     "description":"Players lead factions in an alternate-history 1920s setting. They explore, gather resources, construct buildings, deploy mechs and expand their influence across a shared map."},
+
+    {"name":"Sea Salt & Paper", "min":2,"max":4,"time":30,"category":"Card Game","complexity":"Easy","vibes":"Strategic, Quick & Casual, Competitive",
+     "description":"Players collect origami-themed cards to create combinations and score points. They decide whether to end a round immediately or give opponents another chance to improve their scores."},
+
+    {"name":"Sequence", "min":2,"max":12,"time":30,"category":"Strategy","complexity":"Easy","vibes":"Competitive, Family Friendly, Social",
+     "description":"Players use playing cards to place chips on matching spaces on a board. They aim to create rows of five connected chips while blocking opponents from completing their sequences."},
+
+    {"name":"Sheriff of Nottingham", "min":3,"max":5,"time":60,"category":"Bluffing","complexity":"Medium","vibes":"Bluffing, Social Deduction, Fun & Party",
+     "description":"Players act as merchants bringing goods into a city while one player plays the sheriff. Merchants may declare honest goods or smuggle contraband, and the sheriff decides whom to inspect."},
+
+    {"name":"Small World", "min":2,"max":5,"time":80,"category":"Strategy","complexity":"Medium","vibes":"Strategic, Competitive, Family Friendly",
+     "description":"Players control fantasy races with special powers to conquer territories on a crowded map. As their civilizations decline, they choose new races and continue competing for territory and points."},
+
+    {"name":"Sagrada", "min":1,"max":4,"time":45,"category":"Abstract","complexity":"Medium","vibes":"Strategic, Creative, Family Friendly",
+     "description":"Players construct colourful stained-glass windows using dice. They follow placement restrictions based on colour and number while trying to complete public and private scoring objectives."},
+
+    {"name":"Star Realms", "min":2,"max":2,"time":20,"category":"Deck Building","complexity":"Easy","vibes":"Strategic, Competitive, Quick & Casual",
+     "description":"Two players build space-faring decks by purchasing ships and bases from a shared trade row. They use combat abilities and faction combinations to reduce the opponent's authority to zero."},
+
+    {"name":"Stone Age", "min":2,"max":4,"time":60,"category":"Strategy","complexity":"Medium","vibes":"Strategic, Competitive, Family Friendly",
+     "description":"Players manage prehistoric tribes by assigning workers to collect food, wood, stone and gold. They build huts, develop tools and gather resources to earn points."},
+
+    {"name":"Suburbia", "min":1,"max":4,"time":90,"category":"Strategy","complexity":"Medium","vibes":"Strategic, Competitive",
+     "description":"Players develop their own towns by purchasing and placing residential, commercial, industrial and civic tiles. Tile interactions affect income, reputation and population."},
+
+    {"name":"Takenoko", "min":2,"max":4,"time":45,"category":"Family Game","complexity":"Easy","vibes":"Family Friendly, Strategic, Creative",
+     "description":"Players cultivate a bamboo garden for a hungry panda and a gardener. They place land tiles, irrigate plots and complete objectives involving bamboo growth and panda feeding."},
+
+    {"name":"Targi", "min":2,"max":2,"time":60,"category":"Strategy","complexity":"Medium","vibes":"Strategic, Competitive",
+     "description":"Two players compete as desert traders by placing tribe markers around a grid of cards. They collect goods, acquire tribe cards and build valuable combinations."},
+
+    {"name":"The Mind", "min":2,"max":4,"time":20,"category":"Card Game","complexity":"Easy","vibes":"Cooperative, Quick & Casual, Social",
+     "description":"Players work together to play numbered cards in ascending order without communicating. They must sense when to play their cards and complete increasingly difficult levels."},
+
+    {"name":"The Quest for El Dorado", "min":2,"max":4,"time":60,"category":"Racing Game","complexity":"Medium","vibes":"Strategic, Competitive, Family Friendly",
+     "description":"Players build decks of explorer cards to move through a changing jungle route. They purchase stronger cards and manage obstacles while racing to reach the legendary city of El Dorado."},
+
+    {"name":"The Search for Planet X", "min":1,"max":4,"time":60,"category":"Deduction","complexity":"Medium","vibes":"Strategic, Deduction, Competitive",
+     "description":"Players act as astronomers searching for a hidden planet using logical deduction and scanning actions. They gather information about objects in different sectors and submit theories."},
+
+    {"name":"Tichu", "min":4,"max":4,"time":60,"category":"Card Game","complexity":"Hard","vibes":"Strategic, Competitive, Social",
+     "description":"A partnership card game where teammates try to empty their hands using combinations such as pairs, sequences and bombs. Players make declarations and coordinate to score points."},
+
+    {"name":"Tokaido", "min":2,"max":5,"time":45,"category":"Family Game","complexity":"Easy","vibes":"Family Friendly, Strategic, Relaxed",
+     "description":"Players travel along the famous Japanese East Sea Road, visiting villages, temples, farms and scenic locations. They collect experiences and souvenirs to score points during the journey."},
+
+    {"name":"Trails of Tucana", "min":1,"max":8,"time":15,"category":"Roll and Write","complexity":"Easy","vibes":"Quick & Casual, Strategic, Family Friendly",
+     "description":"Players draw paths between locations on island maps as terrain cards are revealed. They connect villages, landmarks and ports to complete routes and score points."},
+
+    {"name":"Tsuro", "min":2,"max":8,"time":20,"category":"Abstract","complexity":"Easy","vibes":"Family Friendly, Quick & Casual, Competitive",
+     "description":"Players place path tiles to extend routes for their stones on a shared board. They try to keep their stones on the board while forcing opponents to move off the edges."},
+
+    {"name":"Tzolk'in: The Mayan Calendar", "min":2,"max":4,"time":90,"category":"Strategy","complexity":"Hard","vibes":"Strategic, Competitive",
+     "description":"Players place workers on rotating gears representing different Mayan locations. Workers become more powerful as the gears turn, allowing players to gather resources, construct buildings and advance technology."},
+
+    {"name":"Undaunted: Normandy", "min":2,"max":2,"time":45,"category":"Strategy","complexity":"Medium","vibes":"Strategic, Competitive",
+     "description":"Two players command opposing forces during World War II scenarios. They use deck-building mechanics to move units, control objectives and engage in tactical combat."},
+
+    {"name":"Unlock!", "min":1,"max":6,"time":60,"category":"Puzzle Game","complexity":"Easy","vibes":"Cooperative, Deduction, Creative",
+     "description":"Players work together to solve escape-room-style puzzles using cards, clues and a companion app. They explore scenarios, combine objects and solve challenges before time runs out."},
+
+    {"name":"Villainous", "min":2,"max":6,"time":60,"category":"Strategy","complexity":"Medium","vibes":"Strategic, Competitive, Creative",
+     "description":"Each player takes control of a famous fictional villain with a unique objective, deck and game board. Players use abilities and interfere with opponents while pursuing their own victory condition."},
+
+    {"name":"Welcome To...", "min":1,"max":100,"time":25,"category":"Roll and Write","complexity":"Easy","vibes":"Strategic, Quick & Casual, Family Friendly",
+     "description":"Players act as architects designing a suburban neighbourhood. They assign house numbers, build parks and pools, and complete public objectives using shared card combinations."},
+
+    {"name":"Wingspan", "min":1,"max":5,"time":70,"category":"Strategy","complexity":"Medium","vibes":"Strategic, Family Friendly, Relaxed",
+     "description":"Players attract birds to wildlife habitats by playing bird cards. They collect food, lay eggs and activate combinations of bird abilities to build an efficient nature reserve."},
+
+    {"name":"Wooden Sudoku", "min":1,"max":1,"time":30,"category":"Puzzle Game","complexity":"Medium","vibes":"Strategic, Relaxed, Quick & Casual",
+     "description":"A number-placement puzzle in which players fill a nine-by-nine grid so that every row, column and three-by-three box contains each digit from one to nine exactly once."},
+
+    {"name":"YINSH", "min":2,"max":2,"time":30,"category":"Abstract","complexity":"Hard","vibes":"Strategic, Competitive",
+     "description":"A two-player abstract strategy game played with rings and markers. Players move rings, flip markers and try to create rows of five matching markers to remove their rings and win."},
+
+    {"name":"Zendo", "min":3,"max":6,"time":30,"category":"Deduction","complexity":"Medium","vibes":"Creative, Deduction, Social",
+     "description":"Players construct structures using coloured blocks while trying to discover a secret rule. One player knows the rule and marks structures as following or not following it."},
+
+    {"name":"Zombicide", "min":1,"max":6,"time":60,"category":"Cooperative","complexity":"Medium","vibes":"Cooperative, Strategic, Fun & Party",
+     "description":"Players work together as survivors in a zombie-filled world. They explore locations, collect equipment, complete mission objectives and fight increasingly dangerous groups of zombies."},
+
+    {"name":"Acquire", "min":2,"max":6,"time":90,"category":"Strategy","complexity":"Medium","vibes":"Strategic, Competitive",
+     "description":"Players invest in hotel chains by placing tiles on a board and merging companies. They earn money through stock ownership and try to make profitable investments as businesses expand."},
+
+    {"name":"Can't Stop", "min":2,"max":4,"time":30,"category":"Dice Game","complexity":"Easy","vibes":"Quick & Casual, Competitive, Fun & Party",
+     "description":"Players roll four dice and combine them into pairs to advance on numbered columns. They push their luck by continuing to roll or stop to secure progress before losing their turn."},
+
+    {"name":"For Sale", "min":3,"max":6,"time":30,"category":"Auction Game","complexity":"Easy","vibes":"Strategic, Competitive, Quick & Casual",
+     "description":"Players first bid on properties using money, then sell those properties for cheques. The aim is to buy valuable properties at good prices and sell them for maximum profit."},
+
+    {"name":"High Society", "min":3,"max":5,"time":30,"category":"Auction Game","complexity":"Easy","vibes":"Strategic, Competitive, Quick & Casual",
+     "description":"Players bid on luxury items using limited money cards. They try to collect valuable possessions while avoiding penalty cards and ensuring they do not become the poorest player."},
+
+    {"name":"Inis", "min":2,"max":4,"time":90,"category":"Strategy","complexity":"Hard","vibes":"Strategic, Competitive",
+     "description":"Players compete to become king of the Celtic lands through area control, card drafting and negotiation. They can pursue victory through territory, clan presence or sacred sites."},
+
+    {"name":"Isle of Skye", "min":2,"max":5,"time":60,"category":"Strategy","complexity":"Medium","vibes":"Strategic, Competitive",
+     "description":"Players build territories by selecting landscape tiles and setting prices for opponents. They expand their kingdoms and score points according to changing objectives."},
+
+    {"name":"Just Desserts", "min":2,"max":5,"time":20,"category":"Card Game","complexity":"Easy","vibes":"Fun & Party, Quick & Casual, Family Friendly",
+     "description":"Players serve desserts to customers based on their preferences. They collect ingredient cards and match them to customers to earn tips and satisfy orders."},
+
+    {"name":"Karuba: The Card Game", "min":2,"max":6,"time":15,"category":"Card Game","complexity":"Easy","vibes":"Family Friendly, Quick & Casual, Strategic",
+     "description":"Players use cards to create paths through a jungle and guide adventurers towards treasures. They plan routes and collect points while managing the available cards."},
+
+    {"name":"No Thanks!", "min":3,"max":7,"time":20,"category":"Card Game","complexity":"Easy","vibes":"Quick & Casual, Competitive, Fun & Party",
+     "description":"Players decide whether to take a numbered card or pay a chip to pass it to the next player. The goal is to collect low-scoring sequences while avoiding expensive cards."},
+
+    {"name":"Ohanami", "min":2,"max":4,"time":20,"category":"Card Game","complexity":"Easy","vibes":"Strategic, Relaxed, Quick & Casual",
+     "description":"Players draft numbered cards to build ascending gardens across several rounds. Different card colours score differently, and careful drafting helps create valuable sequences."},
+
+    {"name":"PARKS", "min":1,"max":5,"time":50,"category":"Family Game","complexity":"Medium","vibes":"Family Friendly, Strategic, Relaxed",
+     "description":"Players hike through national parks, collecting resources, memories and photographs. They visit parks, purchase equipment and complete goals to score points."},
+
+    {"name":"Pax Pamir: Second Edition", "min":1,"max":5,"time":90,"category":"Strategy","complexity":"Hard","vibes":"Strategic, Competitive",
+     "description":"Players become nineteenth-century Afghan leaders navigating shifting alliances among competing empires. They build influence, recruit cards and adapt to changing political control."},
+
+    {"name":"Project L", "min":1,"max":4,"time":30,"category":"Abstract","complexity":"Easy","vibes":"Strategic, Quick & Casual, Family Friendly",
+     "description":"Players use geometric pieces to complete increasingly complex puzzles. Completing puzzles earns new pieces and rewards, allowing players to build a more efficient collection."},
+
+    {"name":"Regicide", "min":1,"max":4,"time":20,"category":"Card Game","complexity":"Medium","vibes":"Cooperative, Strategic, Quick & Casual",
+     "description":"Players cooperate using a standard deck-inspired system to defeat a series of powerful royal enemies. They combine suits and card effects while managing limited health and resources."},
+
+    {"name":"Scout", "min":2,"max":5,"time":20,"category":"Card Game","complexity":"Easy","vibes":"Strategic, Competitive, Quick & Casual",
+     "description":"Players build and beat card combinations while being restricted from rearranging their hands. They can scout cards from opponents and play stronger combinations to earn points."},
+
+    {"name":"Skyrise", "min":2,"max":4,"time":45,"category":"Strategy","complexity":"Medium","vibes":"Strategic, Competitive",
+     "description":"Players bid for building locations in a fantastical city and construct structures across different districts. They use influence and clever bidding to fulfil objectives and score points."},
+
+    {"name":"The Fox in the Forest", "min":2,"max":2,"time":30,"category":"Card Game","complexity":"Medium","vibes":"Strategic, Competitive, Quick & Casual",
+     "description":"A two-player trick-taking card game with special character abilities. Players try to win tricks without winning too many, balancing careful card play and scoring opportunities."},
+
+    {"name":"The Game", "min":1,"max":5,"time":20,"category":"Card Game","complexity":"Easy","vibes":"Cooperative, Quick & Casual, Strategic",
+     "description":"Players cooperate to place numbered cards onto ascending and descending piles. They must coordinate limited communication and manage their hands to play as many cards as possible."},
+
+    {"name":"The Isle of Cats", "min":1,"max":4,"time":90,"category":"Puzzle Game","complexity":"Medium","vibes":"Strategic, Family Friendly, Creative",
+     "description":"Players rescue cats from an island and arrange them on their boats using polyomino-shaped cat tiles. They complete family patterns and objectives while managing limited space."},
+
+    {"name":"The Resistance", "min":5,"max":10,"time":30,"category":"Social Deduction","complexity":"Easy","vibes":"Social Deduction, Fun & Party, Competitive",
+     "description":"Players secretly belong to either the resistance or the spies. Teams are selected for missions, and spies secretly sabotage missions while resistance members try to identify them."},
+
+    {"name":"The Taverns of Tiefenthal", "min":2,"max":4,"time":60,"category":"Strategy","complexity":"Medium","vibes":"Strategic, Competitive",
+     "description":"Players manage taverns by attracting guests, hiring staff and improving facilities. They use dice and deck-building mechanics to generate income and develop their establishments."},
+
+    {"name":"Trekking Through History", "min":2,"max":4,"time":30,"category":"Family Game","complexity":"Easy","vibes":"Family Friendly, Strategic, Educational",
+     "description":"Players travel through historical events by selecting timeline cards. They manage time tokens, collect experiences and build journeys that score points."},
+
+    {"name":"Unmatched", "min":2,"max":4,"time":30,"category":"Strategy","complexity":"Medium","vibes":"Strategic, Competitive, Quick & Casual",
+     "description":"Players control unique heroes with individual decks and abilities on a battlefield. They move, attack and defend using tactical card combinations to defeat opponents."},
+
+    {"name":"Verdant", "min":1,"max":5,"time":45,"category":"Puzzle Game","complexity":"Medium","vibes":"Strategic, Relaxed, Creative",
+     "description":"Players arrange houseplants and rooms in a home layout. They manage light conditions, plant needs and furniture placement to create an attractive and thriving indoor garden."},
+
+    {"name":"Wyrmspan", "min":1,"max":5,"time":90,"category":"Strategy","complexity":"Medium","vibes":"Strategic, Competitive, Creative",
+     "description":"Players develop dragon sanctuaries by excavating caves and attracting dragons. They manage resources and activate dragon abilities to build powerful combinations and score points."}
 ]
 
 assert len(GAMES) == 55, f"Expected 55 games, found {len(GAMES)}"

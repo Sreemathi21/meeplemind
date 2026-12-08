@@ -1,4 +1,5 @@
 import os
+import time
 from pathlib import Path
 import streamlit as st
 import chromadb
@@ -15,6 +16,32 @@ if not GEMINI_API_KEY:
     st.error("GEMINI_API_KEY is missing. Add it in Streamlit app Settings → Secrets.")
     st.stop()
 client = genai.Client(api_key=GEMINI_API_KEY)
+
+def generate_gemini_response(prompt, max_attempts=4):
+    """Call Gemini with retries for temporary service-unavailable errors."""
+    delays = [2, 4, 8]
+    for attempt in range(max_attempts):
+        try:
+            return client.models.generate_content(
+                model=GEMINI_MODEL,
+                contents=prompt,
+            )
+        except Exception as exc:
+            error_text = str(exc).upper()
+            is_temporary = any(
+                marker in error_text
+                for marker in ("503", "UNAVAILABLE", "HIGH DEMAND", "502", "504")
+            )
+            if not is_temporary or attempt == max_attempts - 1:
+                if is_temporary:
+                    raise RuntimeError(
+                        "Gemini is temporarily busy (503). Please wait a minute and try again. "
+                        "Your app and game database are working; this is a temporary Gemini service issue."
+                    ) from exc
+                raise
+            wait_seconds = delays[attempt]
+            time.sleep(wait_seconds)
+
 
 GAMES = [
     {"name":"Pandemic", "min":2,"max":4,"time":45,"category":"Cooperative","complexity":"Medium","vibes":"Cooperative, Strategic, Family Friendly", "description":"Players work as a disease-control team, travelling the world, treating outbreaks, collecting city cards and discovering cures before outbreaks and infection overwhelm the world. Each role has a special ability. The team wins together by finding cures."},
@@ -166,7 +193,7 @@ Format:
 ## 👥 Players and Playing Time
 ## 🔍 Other Possible Matches
 """
-    response = client.models.generate_content(model=GEMINI_MODEL, contents=prompt)
+    response = generate_gemini_response(prompt)
     return response.text or "I couldn't generate a result. Please try describing another clue."
 
 # ============================================================
@@ -256,7 +283,7 @@ complexity and descriptions. Do not add games outside this list or invent facts.
 If fewer than five candidates exist, recommend only those available.
 Finish by naming the best starting choice and why.
 """
-    response = client.models.generate_content(model=GEMINI_MODEL, contents=prompt)
+    response = generate_gemini_response(prompt)
     return response.text or "I couldn't generate recommendations. Please try again."
 
 
